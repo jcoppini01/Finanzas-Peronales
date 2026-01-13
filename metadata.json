@@ -1,0 +1,9 @@
+{
+  "name": "FinanzaSmart AI",
+  "version": "1.1.0",
+  "status": "stable",
+  "description": "Una aplicación avanzada de finanzas personales que gestiona ingresos, egresos y vencimientos, con recordatorios inteligentes e integración con Google Calendar impulsada por IA.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
